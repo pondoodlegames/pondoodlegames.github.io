@@ -77,9 +77,17 @@ write('privacy', page({ title: 'Privacy · Pondoodle Games', desc: 'Privacy poli
 <section lang="pl"><h1>Polityki prywatności</h1>
 <p>Nasze gry nie mają kont, reklam ani analityki, a ich kod niczego nie wysyła przez internet. Każda gra ma własną politykę:</p>
 <ul class="games">\n${list}\n</ul></section>` }));
+/* strona główna: lista gier (tytuły z nagłówków polityk, bez odnośników do sklepów, dopóki gry nie są opublikowane) */
+const titles = games.map(g => `<li>${esc(g.title)}</li>`).join('\n');
 write('', page({ title: 'Pondoodle Games', desc: 'Pondoodle Games: small games without ads', depth: 0, body: `<section lang="en"><h1>Pondoodle Games</h1>
 <p>Small games without ads, energy or loot boxes. Contact: pondoodlegames@yahoo.com.</p>
+<h2>Our games</h2>
+<ul class="games">\n${titles}\n</ul>
+<p>Look for Pondoodle Games on Google Play and the App Store.</p>
 <p><a href="privacy/">Privacy policies of our games</a></p></section>
 <section lang="pl"><h1>Pondoodle Games</h1>
 <p>Małe gry bez reklam, energii i skrzynek. Kontakt: pondoodlegames@yahoo.com.</p>
+<h2>Nasze gry</h2>
+<ul class="games">\n${titles}\n</ul>
+<p>Szukaj Pondoodle Games w Google Play i App Store.</p>
 <p><a href="privacy/">Polityki prywatności naszych gier</a></p></section>` }));

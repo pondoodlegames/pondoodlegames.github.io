@@ -6,6 +6,7 @@ Strona Pondoodle Games na GitHub Pages: polityki prywatności wszystkich gier po
 - `https://pondoodlegames.github.io/privacy/plac-zabaw/`
 - `https://pondoodlegames.github.io/privacy/spokoj/`
 - `https://pondoodlegames.github.io/privacy/kapibary-na-kolkach/`
+- `https://pondoodlegames.github.io/privacy/wieza/`
 
 Strony pomocy (źródła w `src/help/<gra>.<język>.md`, jedna strona na język):
 
