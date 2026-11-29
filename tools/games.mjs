@@ -173,3 +173,26 @@ Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Ap
 `;
 fs.writeFileSync(path.join(OUT, 'index.html'), html);
 console.log('zapisano games/index.html');
+
+// Krótkie adresy kart gier: games/<id>/ przekierowuje do games/#<id>. Bez znaku #, bo w opisie YouTube
+// „#wars” staje się hasztagiem (link do strony hasztagu i napis nad tytułem filmu). Używa ich marketing_bot (lib/stores.mjs, shortLine).
+for (const g of GAMES) {
+  const dir = path.join(OUT, g.id);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pondoodle Games</title>
+<link rel="canonical" href="https://pondoodlegames.github.io/games/#${g.id}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=../#${g.id}">
+</head>
+<body>
+<p><a href="../#${g.id}">Pondoodle Games: Google Play, App Store</a></p>
+</body>
+</html>
+`);
+}
+console.log(`zapisano krótkie adresy: ${GAMES.map((g) => `games/${g.id}/`).join(', ')}`);
