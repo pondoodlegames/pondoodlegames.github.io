@@ -6,13 +6,13 @@ desc: Privacy policy of the game Capybara River Gems (Kapibarowy Spływ) by Pond
 :en
 # Privacy policy: Capybara River Gems (Kapibarowy Spływ)
 
-Effective date: 29 November 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 29 November 2026 (updated the same day: Daily River leaderboard). Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
 This policy covers the game in Google Play and the App Store (`com.pondoodlegames.river`) and the test version without payments for invited testers (`com.pondoodlegames.river.test`), under every localized name of the game in the stores.
 
 ## In short
 
-The game has no accounts, no ads, no analytics, no leaderboards and no server of its own, and it works fully offline. The game's own code sends nothing over the internet. The developer receives no data about players from the game. Data leaves the device only when you buy or restore the full game through Google Play or the App Store, as described below.
+The game has no accounts, no ads, no analytics and no server of its own, and it works fully offline. The game's own code sends nothing over the internet. The developer receives no data about players from the game. Data leaves the device only when you buy or restore the full game through Google Play or the App Store, and only if you turn on the optional Daily River leaderboard (Google Play Games on Android, Game Center on iPhone and iPad), as described below.
 
 ## What stays on the device
 
@@ -21,6 +21,21 @@ The game stores on the device: stars and progress on the river map, the Daily Ri
 ## Device backup
 
 If backup is turned on (Google on Android, iCloud or a computer backup on iPhone and iPad), the system may keep a copy of the game's save (the data listed above) in your account and restore it on a new device. The system and your account manage this backup; the developer has no access to it. It can be turned off in the device settings.
+
+## Daily River leaderboard (optional)
+
+The game has one optional leaderboard: the Daily River, the same river for everyone each day. On Android it works through Google Play Games (a Google service), on iPhone and iPad through Game Center (an Apple service). It is off by default. The game does not start the Google Play Games library or Game Center until you open the leaderboard card (in Settings or on the Daily River result), answer the question meant for adults and agree; before that the game does not connect to them at all.
+
+When you turn the leaderboard on:
+- you sign in with your Google Play Games profile or your Game Center account (or the service offers to create one);
+- the game sends one number per day: the score of your first won Daily River of that day. A score made while offline waits on the device and is sent later; a score from a previous day is dropped;
+- your score appears on the leaderboard together with your gamer name (and on Android your avatar), visible to other players according to your profile settings;
+- the game reads your place on today's leaderboard and shows it on the Daily River result;
+- Google processes this data under [Google's privacy policy](https://policies.google.com/privacy) (what Google Play Games collects: [developer.android.com/games/pgs/data-collection](https://developer.android.com/games/pgs/data-collection)), and Apple under [Apple's privacy policy](https://www.apple.com/legal/privacy/).
+
+The developer sees the leaderboard the way players do (gamer names and scores) and can remove scores that look tampered with. The developer does not receive your email address or other account data.
+
+You can turn the leaderboard off at any time in Settings ("Leaderboards: on") or on the leaderboard card. From then on the game sends nothing and deletes the score waiting on the device. Scores already sent stay on the leaderboard; you can manage your profile and its data in the Google Play Games or Game Center settings, or ask us to remove a score (give your gamer name).
 
 ## Purchases
 
@@ -32,7 +47,7 @@ The device stores only the fact that the full game is unlocked. The test version
 
 ## Children
 
-The game is meant for players aged 9 and up and their families. It does not collect personal data, including children's data. Buying the full game sits behind a question meant for adults. Nothing in the game opens a website or another app.
+The game is meant for players aged 9 and up and their families. It does not collect personal data, including children's data. Buying the full game and turning on the leaderboard both sit behind a question meant for adults. Nothing in the game opens a website or another app; with the leaderboard on, the game can show the Google Play Games or Game Center leaderboard screen.
 
 ## Permissions
 
@@ -57,13 +72,13 @@ We publish new versions at this address. If the game ever starts collecting any 
 :pl
 # Polityka prywatności: Kapibarowy Spływ
 
-Data obowiązywania: 29 listopada 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Data obowiązywania: 29 listopada 2026 (zmiana tego samego dnia: ranking Rzeki dnia). Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
 Polityka dotyczy gry w Google Play i App Store (`com.pondoodlegames.river`) oraz wersji testowej bez płatności dla zaproszonych testerów (`com.pondoodlegames.river.test`), pod każdą nazwą gry w sklepach.
 
 ## W skrócie
 
-Gra nie ma kont, reklam, analityki, rankingów ani własnego serwera i działa w pełni bez internetu. Kod gry niczego nie wysyła przez internet. Twórca nie otrzymuje od gry danych o grających. Dane opuszczają urządzenie tylko wtedy, gdy kupujesz albo przywracasz pełną grę przez Google Play lub App Store, jak opisano niżej.
+Gra nie ma kont, reklam, analityki ani własnego serwera i działa w pełni bez internetu. Kod gry niczego nie wysyła przez internet. Twórca nie otrzymuje od gry danych o grających. Dane opuszczają urządzenie tylko wtedy, gdy kupujesz albo przywracasz pełną grę przez Google Play lub App Store, oraz tylko wtedy, gdy włączysz dobrowolny ranking Rzeki dnia (Google Play Games na Androidzie, Game Center na iPhonie i iPadzie), jak opisano niżej.
 
 ## Co zostaje na urządzeniu
 
@@ -72,6 +87,21 @@ Gra zapisuje na urządzeniu gwiazdki i postęp na mapie spływu, wyniki i kalend
 ## Kopia zapasowa
 
 Jeśli w urządzeniu jest włączona kopia zapasowa (Google na Androidzie, iCloud albo kopia na komputerze na iPhonie i iPadzie), system może zachować kopię zapisu gry (dane wymienione wyżej) na koncie i przywrócić ją na nowym urządzeniu. Kopią zarządza system i konto użytkownika, twórca nie ma do niej dostępu. Można ją wyłączyć w ustawieniach urządzenia.
+
+## Ranking Rzeki dnia (dobrowolny)
+
+Gra ma jeden dobrowolny ranking: Rzeka dnia, ta sama rzeka dla wszystkich każdego dnia. Na Androidzie działa przez Google Play Games (usługa Google), na iPhonie i iPadzie przez Game Center (usługa Apple). Domyślnie jest wyłączony. Gra nie uruchamia biblioteki Google Play Games ani Game Center, dopóki nie otworzysz karty rankingu (w Ustawieniach albo przy wyniku Rzeki dnia), nie odpowiesz na pytanie dla dorosłych i nie wyrazisz zgody; wcześniej gra w ogóle się z nimi nie łączy.
+
+Gdy włączysz ranking:
+- logujesz się profilem Google Play Games albo kontem Game Center (albo usługa proponuje jego założenie);
+- gra wysyła jedną liczbę dziennie: wynik pierwszej wygranej Rzeki dnia tego dnia. Wynik zdobyty bez sieci czeka na urządzeniu i idzie później; wynik z poprzedniego dnia przepada;
+- wynik pojawia się w rankingu razem z nazwą gracza (a na Androidzie także awatarem), widoczny dla innych graczy zgodnie z ustawieniami profilu;
+- gra odczytuje Twoje miejsce w dzisiejszym rankingu i pokazuje je przy wyniku Rzeki dnia;
+- Google przetwarza te dane zgodnie z [polityką prywatności Google](https://policies.google.com/privacy) (co zbiera Google Play Games: [developer.android.com/games/pgs/data-collection](https://developer.android.com/games/pgs/data-collection)), a Apple zgodnie z [polityką prywatności Apple](https://www.apple.com/pl/legal/privacy/).
+
+Twórca widzi ranking tak jak gracze (nazwy graczy i wyniki) i może usunąć wyniki, które wyglądają na zmanipulowane. Twórca nie otrzymuje adresu e-mail ani innych danych konta.
+
+Ranking można wyłączyć w każdej chwili w Ustawieniach („Ranking: włączony”) albo na karcie rankingu. Od tej chwili gra niczego nie wysyła i usuwa wynik czekający na urządzeniu. Wysłane już wyniki zostają w rankingu; profilem i jego danymi zarządzasz w ustawieniach Google Play Games albo Game Center, możesz też poprosić nas o usunięcie wyniku (podaj nazwę gracza).
 
 ## Zakupy
 
@@ -83,7 +113,7 @@ W urządzeniu zapisuje się tylko informacja, że pełna gra jest odblokowana. W
 
 ## Dzieci
 
-Gra jest przeznaczona dla graczy od 9 lat i ich rodzin. Nie zbiera danych osobowych, także danych dzieci. Zakup pełnej gry jest za pytaniem przeznaczonym dla dorosłych. Nic w grze nie otwiera strony internetowej ani innej aplikacji.
+Gra jest przeznaczona dla graczy od 9 lat i ich rodzin. Nie zbiera danych osobowych, także danych dzieci. Zakup pełnej gry i włączenie rankingu są za pytaniem przeznaczonym dla dorosłych. Nic w grze nie otwiera strony internetowej ani innej aplikacji; przy włączonym rankingu gra może pokazać ekran rankingu Google Play Games albo Game Center.
 
 ## Uprawnienia
 
