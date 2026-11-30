@@ -6,7 +6,7 @@ desc: Privacy policy of the game Pełen Spokój (Capybara Calm) by Pondoodle Gam
 :en
 # Privacy policy: Pełen Spokój (Capybara Calm)
 
-Effective date: 7 November 2026. Previous version: 3 November 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 7 November 2026 (updated 30 November 2026: rating prompt). Previous version: 3 November 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
 This policy covers the game published as Pełen Spokój, Capybara Calm and its localized names in Google Play and the App Store (Android package `com.pondoodlegames.calm`), and its test version `com.pondoodlegames.calm.test`.
 
@@ -16,7 +16,7 @@ The game has no accounts of its own, no ads, no analytics and no server of its o
 
 ## What stays on the device
 
-The game stores on the device: best scores and records for each mode and arena, the results of the daily and weekly challenges, challenge medals, weekly goals, the day streak, badges, game statistics (for example the longest round), the hat and outfit you wear, the last chosen arena and Zen length, sound, vibration and language settings, whether the full game is unlocked, which free trials you used today, and whether leaderboards and cloud save are on (with scores waiting to be sent while you are offline). Apart from what is described under Leaderboards and Cloud save, the game does not send this data anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: best scores and records for each mode and arena, the results of the daily and weekly challenges, challenge medals, weekly goals, the day streak, badges, game statistics (for example the longest round), the hat and outfit you wear, the last chosen arena and Zen length, sound, vibration and language settings, whether the full game is unlocked, which free trials you used today, and whether leaderboards and cloud save are on (with scores waiting to be sent while you are offline). It also keeps a note of when it first ran and in which version it last asked for a rating, so it doesn't ask too often. Apart from what is described under Leaderboards and Cloud save, the game does not send this data anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -58,6 +58,10 @@ Google keeps the copy in your Google account under [Google's privacy policy](htt
 
 On Android the game can share the text of your Daily Challenge result (date, arena, score, chain and day streak) through the system share menu. The text goes only to the app you pick there, only when you tap the share button.
 
+## Rating prompt
+
+After completing a challenge or beating a record, on a later day than the first launch and never in the first session, the game may ask the store to show its rating window, at most once per game version. Google Play (In-App Review) or Apple decides whether the window appears at all. Any rating or review is given to the store under your store account; the game does not receive it and does not learn whether you rated.
+
 ## Children
 
 The game is made for teenagers and adults and is not directed at children under 13. It collects no personal data from anyone, children included.
@@ -81,7 +85,7 @@ We publish new versions of this policy at this address. If the game ever starts 
 :pl
 # Polityka prywatności: Pełen Spokój (Capybara Calm)
 
-Data obowiązywania: 7 listopada 2026. Poprzednia wersja: 3 listopada 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Data obowiązywania: 7 listopada 2026 (zmiana 30 listopada 2026: prośba o ocenę). Poprzednia wersja: 3 listopada 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
 Polityka dotyczy gry wydanej jako Pełen Spokój, Capybara Calm i pod przetłumaczonymi nazwami w Google Play i App Store (pakiet Androida `com.pondoodlegames.calm`) oraz jej wersji testowej `com.pondoodlegames.calm.test`.
 
@@ -91,7 +95,7 @@ Gra nie ma własnych kont, reklam, analityki ani własnego serwera, a cała gra 
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu: rekordy każdego trybu i areny, wyniki Wyzwania dnia i Wyzwania tygodnia, medale z wyzwań, cele tygodnia, serię dni, odznaki, statystyki gry (na przykład najdłuższą rundę), noszoną czapkę i strój, ostatnio wybraną arenę i długość Zen, ustawienia dźwięku, wibracji i języka, informację, czy pełna gra jest odblokowana, które dzisiejsze próby za darmo zostały wykorzystane, oraz czy ranking i zapis w chmurze są włączone (razem z wynikami, które czekają na wysłanie, gdy nie ma sieci). Poza tym, co opisują części „Ranking” i „Zapis w chmurze”, gra nigdzie tych danych nie wysyła. Usunięcie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu: rekordy każdego trybu i areny, wyniki Wyzwania dnia i Wyzwania tygodnia, medale z wyzwań, cele tygodnia, serię dni, odznaki, statystyki gry (na przykład najdłuższą rundę), noszoną czapkę i strój, ostatnio wybraną arenę i długość Zen, ustawienia dźwięku, wibracji i języka, informację, czy pełna gra jest odblokowana, które dzisiejsze próby za darmo zostały wykorzystane, oraz czy ranking i zapis w chmurze są włączone (razem z wynikami, które czekają na wysłanie, gdy nie ma sieci). Zapisuje też, kiedy została pierwszy raz uruchomiona i w której wersji ostatnio prosiła o ocenę, żeby nie prosić zbyt często. Poza tym, co opisują części „Ranking” i „Zapis w chmurze”, gra nigdzie tych danych nie wysyła. Usunięcie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa
 
@@ -132,6 +136,10 @@ Kopię przechowuje Google na Twoim koncie Google zgodnie z [polityką prywatnoś
 ## Udostępnianie wyniku
 
 Na Androidzie gra może udostępnić tekst wyniku Wyzwania dnia (data, arena, wynik, łańcuch i seria dni) przez systemowe menu udostępniania. Tekst trafia tylko do aplikacji, którą tam wybierzesz, i tylko po dotknięciu przycisku udostępniania.
+
+## Prośba o ocenę
+
+Po ukończeniu wyzwania albo pobiciu rekordu, w innym dniu niż pierwsze uruchomienie i nigdy w pierwszej sesji, gra może poprosić sklep o pokazanie okna oceny, najwyżej raz na wersję gry. Czy okno w ogóle się pokaże, decyduje Google Play (In-App Review) albo Apple. Ocenę lub recenzję wystawia się w sklepie na koncie użytkownika; gra jej nie otrzymuje i nie wie, czy ocena została wystawiona.
 
 ## Dzieci
 

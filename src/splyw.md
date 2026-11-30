@@ -6,17 +6,17 @@ desc: Privacy policy of the game Capybara River Gems (Kapibarowy Spływ) by Pond
 :en
 # Privacy policy: Capybara River Gems (Kapibarowy Spływ)
 
-Effective date: 29 November 2026 (updated the same day: Daily River leaderboard). Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 29 November 2026 (updated the same day: Daily River leaderboard; 30 November 2026: rating prompt). Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
 This policy covers the game in Google Play and the App Store (`com.pondoodlegames.river`) and the test version without payments for invited testers (`com.pondoodlegames.river.test`), under every localized name of the game in the stores.
 
 ## In short
 
-The game has no accounts, no ads, no analytics and no server of its own, and it works fully offline. The game's own code sends nothing over the internet. The developer receives no data about players from the game. Data leaves the device only when you buy or restore the full game through Google Play or the App Store, and only if you turn on the optional Daily River leaderboard (Google Play Games on Android, Game Center on iPhone and iPad), as described below.
+The game has no accounts, no ads, no analytics and no server of its own, and it works fully offline. The game's own code sends nothing over the internet. The developer receives no data about players from the game. Data leaves the device only when you buy or restore the full game through Google Play or the App Store, and only if you turn on the optional Daily River leaderboard (Google Play Games on Android, Game Center on iPhone and iPad), and through the store's rating window, as described below.
 
 ## What stays on the device
 
-The game stores on the device: stars and progress on the river map, the Daily River results and calendar, the kilometer reached in Further Downstream, the Quiet Cove jar, the count of new levels played today (the daily rest limit of the free version), settings (sound, music, language) and whether the full game is unlocked. The game does not send any of this anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: stars and progress on the river map, the Daily River results and calendar, the kilometer reached in Further Downstream, the Quiet Cove jar, the count of new levels played today (the daily rest limit of the free version), settings (sound, music, language) and whether the full game is unlocked. It also keeps a note of when it first ran and in which version it last asked for a rating, so it doesn't ask too often. The game does not send any of this anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -45,9 +45,13 @@ On iPhone and iPad, the App Store handles the purchase under Apple's terms, thro
 
 The device stores only the fact that the full game is unlocked. The test version has no payments and no billing library.
 
+## Rating prompt
+
+After the first three stars on a river level, on a later day than the first launch and never in the first session, the game may ask the store to show its rating window, at most once per game version. Google Play (In-App Review) or Apple decides whether the window appears at all. Any rating or review is given to the store under your store account; the game does not receive it and does not learn whether you rated.
+
 ## Children
 
-The game is meant for players aged 9 and up and their families. It does not collect personal data, including children's data. Buying the full game and turning on the leaderboard both sit behind a question meant for adults. Nothing in the game opens a website or another app; with the leaderboard on, the game can show the Google Play Games or Game Center leaderboard screen.
+The game is meant for players aged 13 and up. It does not collect personal data, including children's data. Buying the full game and turning on the leaderboard both sit behind a question meant for adults. Nothing in the game opens a website or another app; with the leaderboard on, the game can show the Google Play Games or Game Center leaderboard screen.
 
 ## Permissions
 
@@ -72,17 +76,17 @@ We publish new versions at this address. If the game ever starts collecting any 
 :pl
 # Polityka prywatności: Kapibarowy Spływ
 
-Data obowiązywania: 29 listopada 2026 (zmiana tego samego dnia: ranking Rzeki dnia). Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Data obowiązywania: 29 listopada 2026 (zmiana tego samego dnia: ranking Rzeki dnia; 30 listopada 2026: prośba o ocenę). Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
 Polityka dotyczy gry w Google Play i App Store (`com.pondoodlegames.river`) oraz wersji testowej bez płatności dla zaproszonych testerów (`com.pondoodlegames.river.test`), pod każdą nazwą gry w sklepach.
 
 ## W skrócie
 
-Gra nie ma kont, reklam, analityki ani własnego serwera i działa w pełni bez internetu. Kod gry niczego nie wysyła przez internet. Twórca nie otrzymuje od gry danych o grających. Dane opuszczają urządzenie tylko wtedy, gdy kupujesz albo przywracasz pełną grę przez Google Play lub App Store, oraz tylko wtedy, gdy włączysz dobrowolny ranking Rzeki dnia (Google Play Games na Androidzie, Game Center na iPhonie i iPadzie), jak opisano niżej.
+Gra nie ma kont, reklam, analityki ani własnego serwera i działa w pełni bez internetu. Kod gry niczego nie wysyła przez internet. Twórca nie otrzymuje od gry danych o grających. Dane opuszczają urządzenie tylko wtedy, gdy kupujesz albo przywracasz pełną grę przez Google Play lub App Store, oraz tylko wtedy, gdy włączysz dobrowolny ranking Rzeki dnia (Google Play Games na Androidzie, Game Center na iPhonie i iPadzie), oraz przez okno oceny w sklepie, jak opisano niżej.
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu gwiazdki i postęp na mapie spływu, wyniki i kalendarz Rzeki dnia, kilometr osiągnięty w Dalszym spływie, słoik ze Spokojnej zatoczki, liczbę nowych poziomów rozegranych dziś (dzienny limit odpoczynku w wersji darmowej), ustawienia (dźwięk, muzyka, język) oraz informację, czy pełna gra jest odblokowana. Gra nigdzie tych danych nie wysyła. Usunięcie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu gwiazdki i postęp na mapie spływu, wyniki i kalendarz Rzeki dnia, kilometr osiągnięty w Dalszym spływie, słoik ze Spokojnej zatoczki, liczbę nowych poziomów rozegranych dziś (dzienny limit odpoczynku w wersji darmowej), ustawienia (dźwięk, muzyka, język) oraz informację, czy pełna gra jest odblokowana. Zapisuje też, kiedy została pierwszy raz uruchomiona i w której wersji ostatnio prosiła o ocenę, żeby nie prosić zbyt często. Gra nigdzie tych danych nie wysyła. Usunięcie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa
 
@@ -111,9 +115,13 @@ Na iPhonie i iPadzie zakup obsługuje App Store na warunkach Apple, przez wbudow
 
 W urządzeniu zapisuje się tylko informacja, że pełna gra jest odblokowana. Wersja testowa nie ma płatności ani biblioteki płatności.
 
+## Prośba o ocenę
+
+Po pierwszych trzech gwiazdkach na poziomie spływu, w innym dniu niż pierwsze uruchomienie i nigdy w pierwszej sesji, gra może poprosić sklep o pokazanie okna oceny, najwyżej raz na wersję gry. Czy okno w ogóle się pokaże, decyduje Google Play (In-App Review) albo Apple. Ocenę lub recenzję wystawia się w sklepie na koncie użytkownika; gra jej nie otrzymuje i nie wie, czy ocena została wystawiona.
+
 ## Dzieci
 
-Gra jest przeznaczona dla graczy od 9 lat i ich rodzin. Nie zbiera danych osobowych, także danych dzieci. Zakup pełnej gry i włączenie rankingu są za pytaniem przeznaczonym dla dorosłych. Nic w grze nie otwiera strony internetowej ani innej aplikacji; przy włączonym rankingu gra może pokazać ekran rankingu Google Play Games albo Game Center.
+Gra jest przeznaczona dla graczy od 13 lat. Nie zbiera danych osobowych, także danych dzieci. Zakup pełnej gry i włączenie rankingu są za pytaniem przeznaczonym dla dorosłych. Nic w grze nie otwiera strony internetowej ani innej aplikacji; przy włączonym rankingu gra może pokazać ekran rankingu Google Play Games albo Game Center.
 
 ## Uprawnienia
 

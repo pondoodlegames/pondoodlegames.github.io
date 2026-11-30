@@ -6,7 +6,7 @@ desc: Privacy policy of the game Capybara Wars: Cosmos (Kapibara Wars: Kosmos) b
 :en
 # Privacy policy: Capybara Wars: Cosmos (Kapibara Wars: Kosmos)
 
-Effective date: 5 November 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 5 November 2026 (updated 30 November 2026: rating prompt). Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
 This policy covers the full version in Google Play and the App Store (`com.pondoodlegames.kapibaraspace`), the Android test version without payments (`com.pondoodlegames.kapibaraspace.test`) and the builds for testers without payments, under every localized name of the game in the stores. It is a separate game from Capybara Wars and has its own policy.
 
@@ -16,7 +16,7 @@ The game has no accounts, no ads, no analytics and no server of its own. The gam
 
 ## What stays on the device
 
-The game stores on the device: stars and progress, challenge results, endless mode records, unlocked hats, settings (sound, graphics, language, difficulty), the last state of a battle in progress, and whether the full game is unlocked. The game does not send this data anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: stars and progress, challenge results, endless mode records, unlocked hats, settings (sound, graphics, language, difficulty), the last state of a battle in progress, and whether the full game is unlocked. It also keeps a note of when it first ran and in which version it last asked for a rating, so it doesn't ask too often. The game does not send this data anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -33,6 +33,10 @@ The device stores only the fact that the full game is unlocked. The test version
 ## Store statistics
 
 Google Play and the App Store give the developer aggregated statistics, such as install counts and crash rates, if the user agreed on the device to share diagnostics. This is the stores' data and the game does not collect it.
+
+## Rating prompt
+
+After completing a world of the full game, on a later day than the first launch and never in the first session, the game may ask the store to show its rating window, at most once per game version. It asks only players who have bought the full game, which sits behind the task intended for adults. Google Play (In-App Review) or Apple decides whether the window appears at all. Any rating or review is given to the store under your store account; the game does not receive it and does not learn whether you rated.
 
 ## Children
 
@@ -53,7 +57,7 @@ We publish new versions at this address. If the game ever starts collecting any 
 :pl
 # Polityka prywatności: Kapibara Wars: Kosmos
 
-Data obowiązywania: 5 listopada 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Data obowiązywania: 5 listopada 2026 (zmiana 30 listopada 2026: prośba o ocenę). Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
 Polityka dotyczy wersji pełnej w Google Play i App Store (`com.pondoodlegames.kapibaraspace`), testowej wersji na Androida bez płatności (`com.pondoodlegames.kapibaraspace.test`) oraz wersji dla testerów bez płatności, pod każdą nazwą gry w sklepach. To osobna gra niż Kapibara Wars i ma własną politykę.
 
@@ -63,7 +67,7 @@ Gra nie ma kont, reklam, analityki ani własnego serwera. Kod gry niczego nie wy
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu gwiazdki i postęp, wyniki wyzwań, rekordy trybu bez końca, zdobyte czapki, ustawienia (dźwięk, grafika, język, poziom trudności), ostatni stan rozpoczętej bitwy oraz informację, czy pełna gra jest odblokowana. Te dane nie opuszczają urządzenia za sprawą gry. Usunięcie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu gwiazdki i postęp, wyniki wyzwań, rekordy trybu bez końca, zdobyte czapki, ustawienia (dźwięk, grafika, język, poziom trudności), ostatni stan rozpoczętej bitwy oraz informację, czy pełna gra jest odblokowana. Zapisuje też, kiedy została pierwszy raz uruchomiona i w której wersji ostatnio prosiła o ocenę, żeby nie prosić zbyt często. Te dane nie opuszczają urządzenia za sprawą gry. Usunięcie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa
 
@@ -80,6 +84,10 @@ W urządzeniu zapisuje się tylko informacja, że pełna gra jest odblokowana. W
 ## Statystyki sklepów
 
 Google Play i App Store udostępniają twórcy zbiorcze statystyki, na przykład liczbę instalacji i odsetek awarii, jeśli użytkownik zgodził się w urządzeniu na dzielenie się danymi diagnostycznymi. To dane sklepów, gra ich nie zbiera.
+
+## Prośba o ocenę
+
+Po ukończeniu świata w pełnej grze, w innym dniu niż pierwsze uruchomienie i nigdy w pierwszej sesji, gra może poprosić sklep o pokazanie okna oceny, najwyżej raz na wersję gry. Prosi tylko graczy, którzy kupili pełną grę, a zakup jest za zadaniem przeznaczonym dla dorosłych. Czy okno w ogóle się pokaże, decyduje Google Play (In-App Review) albo Apple. Ocenę lub recenzję wystawia się w sklepie na koncie użytkownika; gra jej nie otrzymuje i nie wie, czy ocena została wystawiona.
 
 ## Dzieci
 
