@@ -80,14 +80,14 @@ write('privacy', page({ title: 'Privacy · Pondoodle Games', desc: 'Privacy poli
 /* strona główna: lista gier (tytuły z nagłówków polityk) , odnośnik do strony gier z odznakami sklepów (games/, generuje tools/games.mjs) i do strony prasowej (press/, generuje marketing_bot/tools/press.mjs) */
 const titles = games.map(g => `<li>${esc(g.title)}</li>`).join('\n');
 write('', page({ title: 'Pondoodle Games', desc: 'Pondoodle Games: small games without ads', depth: 0, body: `<section lang="en"><h1>Pondoodle Games</h1>
-<p>Small games without ads, energy or loot boxes. Contact: pondoodlegames@yahoo.com.</p>
+<p>Small games without energy or loot boxes. The capybara games have no ads; the card games show one ad after a finished game, and one purchase removes it. Contact: pondoodlegames@yahoo.com.</p>
 <h2>Our games</h2>
 <ul class="games">\n${titles}\n</ul>
 <p><a href="games/">All our games with Google Play and App Store links</a></p>
 <p><a href="press/">Press kit</a>: facts, screenshots and key art for coverage</p>
 <p><a href="privacy/">Privacy policies of our games</a></p></section>
 <section lang="pl"><h1>Pondoodle Games</h1>
-<p>Małe gry bez reklam, energii i skrzynek. Kontakt: pondoodlegames@yahoo.com.</p>
+<p>Małe gry bez energii i skrzynek. Gry z kapibarami są bez reklam; gry karciane pokazują jedną reklamę po skończonej partii, a jeden zakup ją wyłącza. Kontakt: pondoodlegames@yahoo.com.</p>
 <h2>Nasze gry</h2>
 <ul class="games">\n${titles}\n</ul>
 <p><a href="games/">Wszystkie nasze gry z linkami do Google Play i App Store</a></p>
