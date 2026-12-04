@@ -22,9 +22,9 @@ The game stores on the device: your story progress and choices, the expedition i
 
 If backup is turned on, the system may keep this save data in your account and restore it on a new device: Google backup on Android, iCloud Backup or a computer backup on iPhone and iPad. The system and your account manage this backup; the developer has no access to it. It can be turned off in the device settings.
 
-## The age question
+## Age and ads
 
-Before the first ad the game asks once for your year of birth (you can choose "I'd rather not say"). It keeps only whether you are 18 or older. If you are under 18 or do not answer, the game tells Google to treat you as a user under the age of consent: Google then shows no consent form and only non-personalized, limited ads. The answer stays on the device.
+The game does not ask for your age. It tells Google to treat every player as a user under the age of consent: in the European Economic Area, the United Kingdom and Switzerland, Google then shows no consent form and only non-personalized, limited ads. Test versions released before 4 December 2026 asked once for the year of birth and kept only whether the player was 18 or older; such an answer stays on the device and is used as it was given.
 
 ## Ads
 
@@ -40,7 +40,7 @@ On Android the SDK may also use the system's ad services (Privacy Sandbox) for a
 Google uses this data to deliver and measure ads, to limit how often ads repeat, to prevent fraud and, only where you agree, to show personalized ads. How Google uses this data: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [Google's privacy policy](https://policies.google.com/privacy). Google acts as a separate controller of this data. The developer receives only aggregated reports from AdMob (for example, how many ads were shown and earnings), not data about individual players.
 
 **Your choices.**
-- In the European Economic Area, the United Kingdom and Switzerland, and in US states with privacy laws, the game shows Google's consent message before loading ads. You can agree, refuse or choose options. If you refuse, Google shows only non-personalized or limited ads.
+- In the European Economic Area, the United Kingdom and Switzerland, every player gets only non-personalized, limited ads, so the game shows no consent form there (see Age and ads). In US states with privacy laws, the game may show Google's privacy message before loading ads; you can agree, refuse or choose options. If you refuse, Google shows only non-personalized or limited ads.
 - You can change your choice at any time with "Privacy choices" in the game's Settings, under "Support and privacy".
 - On iPhone and iPad the system asks whether the app may track you. If you choose "Ask App Not to Track", the IDFA is not shared. You can change this in Settings, Privacy & Security, Tracking.
 - On Android you can reset or delete your advertising ID in the system settings (Google, Ads, or Privacy, Ads).
@@ -61,7 +61,7 @@ Google Play and the App Store give the developer aggregated statistics, such as 
 
 ## Children
 
-The game is made for players aged 13 and older. It is not directed at children under 13, and its ads are not child-directed. Players under 18 receive only non-personalized, limited ads (see The age question).
+The game is made for players aged 13 and older. It is not directed at children under 13, and its ads are not child-directed. In the European Economic Area, the United Kingdom and Switzerland, all players receive only non-personalized, limited ads (see Age and ads).
 
 ## Permissions
 
@@ -69,7 +69,7 @@ The game does not use the camera, microphone, location, contacts or user files. 
 
 ## Deleting your data and your rights
 
-1. **Data on the device** (story progress, settings, the age answer): uninstall the game, or clear its data in the Android settings. "Delete save" in the game removes the story progress. The developer keeps nothing anywhere else.
+1. **Data on the device** (story progress, settings): uninstall the game, or clear its data in the Android settings. "Delete save" in the game removes the story progress. The developer keeps nothing anywhere else.
 2. **Ad data at Google:** reset or delete your advertising ID (Android) or turn off tracking (iPhone and iPad), and change your consent with "Privacy choices" in the game's Settings. Google keeps and deletes its data under its own policy; you can manage it at [myadcenter.google.com](https://myadcenter.google.com) and exercise your rights with Google directly.
 3. **Questions:** email pondoodlegames@yahoo.com.
 
@@ -96,9 +96,9 @@ Gra zapisuje na urządzeniu: postęp fabuły i Twoje wybory, wyprawę w toku, dr
 
 Jeśli kopia zapasowa jest włączona, system może przechowywać te dane na Twoim koncie i przywrócić je na nowym urządzeniu: kopia Google na Androidzie, kopia iCloud albo kopia na komputerze na iPhonie i iPadzie. Tą kopią zarządza system i Twoje konto; twórca nie ma do niej dostępu. Można ją wyłączyć w ustawieniach urządzenia.
 
-## Pytanie o wiek
+## Wiek a reklamy
 
-Przed pierwszą reklamą gra raz pyta o rok urodzenia (możesz wybrać „Wolę nie podawać”). Zapamiętuje tylko, czy masz co najmniej 18 lat. Jeśli masz mniej niż 18 lat albo nie odpowiesz, gra prosi Google, by traktował Cię jak użytkownika poniżej wieku zgody: Google nie pokazuje wtedy formularza zgody i wyświetla tylko reklamy niespersonalizowane i ograniczone. Odpowiedź zostaje na urządzeniu.
+Gra nie pyta o wiek. Prosi Google, by traktował każdego gracza jak użytkownika poniżej wieku zgody: w Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii Google nie pokazuje wtedy formularza zgody i wyświetla tylko reklamy niespersonalizowane i ograniczone. Wersje testowe wydane przed 4 grudnia 2026 raz pytały o rok urodzenia i zapamiętywały tylko, czy gracz ma co najmniej 18 lat; taka odpowiedź zostaje na urządzeniu i działa tak, jak została podana.
 
 ## Reklamy
 
@@ -114,7 +114,7 @@ Na Androidzie SDK może też korzystać z systemowych usług reklamowych (Privac
 Google używa tych danych, żeby dostarczać i mierzyć reklamy, ograniczać ich powtarzanie, zapobiegać oszustwom i, tylko jeśli się zgodzisz, pokazywać reklamy spersonalizowane. Jak Google korzysta z tych danych: [Jak Google wykorzystuje informacje z witryn i aplikacji, które korzystają z naszych usług](https://policies.google.com/technologies/partner-sites?hl=pl) i [Polityka prywatności Google](https://policies.google.com/privacy?hl=pl). Google jest odrębnym administratorem tych danych. Twórca dostaje z AdMob tylko zbiorcze raporty (np. ile reklam pokazano i ile zarobiły), a nie dane o poszczególnych graczach.
 
 **Twoje wybory.**
-- W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii oraz w stanach USA z przepisami o prywatności gra przed wczytaniem reklam pokazuje komunikat zgody Google. Możesz się zgodzić, odmówić albo wybrać opcje. Po odmowie Google pokazuje tylko reklamy niespersonalizowane albo ograniczone.
+- W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii każdy gracz dostaje tylko reklamy niespersonalizowane i ograniczone, więc gra nie pokazuje tam formularza zgody (zob. Wiek a reklamy). W stanach USA z przepisami o prywatności gra może przed wczytaniem reklam pokazać komunikat Google o prywatności; możesz się zgodzić, odmówić albo wybrać opcje. Po odmowie Google pokazuje tylko reklamy niespersonalizowane albo ograniczone.
 - Wybór możesz zmienić w każdej chwili przyciskiem „Ustawienia prywatności” w Ustawieniach gry, w części „Wsparcie i prywatność”.
 - Na iPhonie i iPadzie system pyta, czy aplikacja może Cię śledzić. Jeśli wybierzesz „Poproś, by aplikacja nie śledziła”, IDFA nie jest udostępniany. Zmienisz to w Ustawieniach, Prywatność i ochrona, Śledzenie.
 - Na Androidzie możesz zresetować albo usunąć identyfikator reklamowy w ustawieniach systemu (Google, Reklamy albo Prywatność, Reklamy).
@@ -135,7 +135,7 @@ Google Play i App Store przekazują twórcy zbiorcze statystyki, np. liczbę ins
 
 ## Dzieci
 
-Gra jest przeznaczona dla graczy w wieku od 13 lat. Nie jest skierowana do dzieci poniżej 13 lat, a jej reklamy nie są kierowane do dzieci. Gracze poniżej 18 lat dostają tylko reklamy niespersonalizowane i ograniczone (zob. Pytanie o wiek).
+Gra jest przeznaczona dla graczy w wieku od 13 lat. Nie jest skierowana do dzieci poniżej 13 lat, a jej reklamy nie są kierowane do dzieci. W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii wszyscy gracze dostają tylko reklamy niespersonalizowane i ograniczone (zob. Wiek a reklamy).
 
 ## Uprawnienia
 
@@ -143,7 +143,7 @@ Gra nie korzysta z aparatu, mikrofonu, lokalizacji, kontaktów ani plików użyt
 
 ## Usuwanie danych i Twoje prawa
 
-1. **Dane na urządzeniu** (postęp fabuły, ustawienia, odpowiedź o wiek): odinstaluj grę albo wyczyść jej dane w ustawieniach Androida. „Usuń zapis” w grze usuwa postęp fabuły. Twórca nie przechowuje niczego gdzie indziej.
+1. **Dane na urządzeniu** (postęp fabuły, ustawienia): odinstaluj grę albo wyczyść jej dane w ustawieniach Androida. „Usuń zapis” w grze usuwa postęp fabuły. Twórca nie przechowuje niczego gdzie indziej.
 2. **Dane reklamowe w Google:** zresetuj albo usuń identyfikator reklamowy (Android) albo wyłącz śledzenie (iPhone i iPad) i zmień zgodę przyciskiem „Ustawienia prywatności” w Ustawieniach gry. Google przechowuje i usuwa swoje dane według własnej polityki; możesz nimi zarządzać na [myadcenter.google.com](https://myadcenter.google.com) i realizować swoje prawa bezpośrednio w Google.
 3. **Pytania:** napisz na pondoodlegames@yahoo.com.
 
