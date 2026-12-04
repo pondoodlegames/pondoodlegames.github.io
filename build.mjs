@@ -72,22 +72,22 @@ for (const f of fs.existsSync(HELP) ? fs.readdirSync(HELP).filter(f => f.endsWit
 }
 const list = games.map(g => `<li><a href="${g.slug.replace(/^privacy\//, '')}/">${esc(g.title)}</a></li>`).join('\n');
 write('privacy', page({ title: 'Privacy · Pondoodle Games', desc: 'Privacy policies of Pondoodle Games apps', depth: 1, body: `<section lang="en"><h1>Privacy policies</h1>
-<p>Our games have no accounts, ads or analytics, and their code sends nothing over the internet. Each game has its own policy:</p>
+<p>Our games have no accounts and no analytics of their own. Most send nothing over the internet; the games with ads (the card games and Tangerine Ballad) use Google AdMob, as their policies explain. Each game has its own policy:</p>
 <ul class="games">\n${list}\n</ul></section>
 <section lang="pl"><h1>Polityki prywatności</h1>
-<p>Nasze gry nie mają kont, reklam ani analityki, a ich kod niczego nie wysyła przez internet. Każda gra ma własną politykę:</p>
+<p>Nasze gry nie mają kont ani własnej analityki. Większość niczego nie wysyła przez internet; gry z reklamami (karciane i Ballada o Mandarynce) używają Google AdMob, co opisują ich polityki. Każda gra ma własną politykę:</p>
 <ul class="games">\n${list}\n</ul></section>` }));
 /* strona główna: lista gier (tytuły z nagłówków polityk) , odnośnik do strony gier z odznakami sklepów (games/, generuje tools/games.mjs) i do strony prasowej (press/, generuje marketing_bot/tools/press.mjs) */
 const titles = games.map(g => `<li>${esc(g.title)}</li>`).join('\n');
 write('', page({ title: 'Pondoodle Games', desc: 'Pondoodle Games: small games without ads', depth: 0, body: `<section lang="en"><h1>Pondoodle Games</h1>
-<p>Small games without energy or loot boxes. The capybara games have no ads; the card games show one ad after a finished game, and one purchase removes it. Contact: pondoodlegames@yahoo.com.</p>
+<p>Small games without energy or loot boxes. The capybara games have no ads, except Tangerine Ballad, which shows video ads only when you choose to watch one for a bonus and one full-screen ad after a finished expedition; the card games show one ad after a finished game. In each, one purchase removes the full-screen ads. Contact: pondoodlegames@yahoo.com.</p>
 <h2>Our games</h2>
 <ul class="games">\n${titles}\n</ul>
 <p><a href="games/">All our games with Google Play and App Store links</a></p>
 <p><a href="press/">Press kit</a>: facts, screenshots and key art for coverage</p>
 <p><a href="privacy/">Privacy policies of our games</a></p></section>
 <section lang="pl"><h1>Pondoodle Games</h1>
-<p>Małe gry bez energii i skrzynek. Gry z kapibarami są bez reklam; gry karciane pokazują jedną reklamę po skończonej partii, a jeden zakup ją wyłącza. Kontakt: pondoodlegames@yahoo.com.</p>
+<p>Małe gry bez energii i skrzynek. Gry z kapibarami są bez reklam, z wyjątkiem Ballady o Mandarynce, która pokazuje filmy reklamowe tylko wtedy, gdy sam zechcesz obejrzeć je za premię, i jedną reklamę pełnoekranową po skończonej wyprawie; gry karciane pokazują jedną reklamę po skończonej partii. W każdej z nich jeden zakup wyłącza reklamy pełnoekranowe. Kontakt: pondoodlegames@yahoo.com.</p>
 <h2>Nasze gry</h2>
 <ul class="games">\n${titles}\n</ul>
 <p><a href="games/">Wszystkie nasze gry z linkami do Google Play i App Store</a></p>
