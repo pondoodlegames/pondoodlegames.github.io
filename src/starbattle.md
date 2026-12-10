@@ -16,7 +16,7 @@ The game has no accounts, no analytics of its own and no server of its own. You 
 
 ## What stays on the device
 
-The game stores on the device: the board in progress (so you can continue later), your statistics for each level (boards solved, best and average times, boards solved without hints), the days on which you solved the daily puzzle and your streaks, which boards you have already played, settings (sound, automatic crosses, timer, look, language), whether the tutorial has been shown, the date you first played and how many boards you solved that day (used only to keep ads away on your first day). It also stores whether Star Battle Plus is unlocked. The game does not send this data anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: the board in progress (so you can continue later), your statistics for each level (boards solved, best and average times, boards solved without hints), the days on which you solved the daily puzzle and your streaks, which boards you have already played, settings (sound, automatic crosses, timer, look, language), the level you played last, whether the tutorial and the Master level tip have been shown, the date you first played, how many boards you solved today and when the last ad was shown (used only to space out ads and to keep them away early on your first day). It also stores whether Star Battle Plus is unlocked. The game does not send this data anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -41,7 +41,7 @@ Google uses this data to deliver and measure ads, to limit how often ads repeat,
 
 ## Sharing your result
 
-When you tap "Share result" after the daily puzzle, the game passes a short text (the puzzle number, your time and streak) to the system share sheet. Nothing is sent unless you pick an app and send it yourself; the developer receives nothing.
+When you tap "Share result" after the daily puzzle, the game passes a short text (the puzzle number, your time, the number of hints used and your streak, never the solution) to the system share sheet, or copies it to the clipboard where there is no share sheet. Nothing is sent unless you pick an app or paste the text and send it yourself; the developer receives nothing.
 
 ## Purchases (Star Battle Plus)
 
@@ -84,7 +84,7 @@ Gra nie ma kont, własnej analityki ani własnego serwera. Rozwiązujesz łamig�
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu: planszę w toku (żeby można było do niej wrócić), statystyki każdego poziomu (rozwiązane plansze, najlepszy i średni czas, plansze bez podpowiedzi), dni, w których rozwiązano łamigłówkę dnia, i serie, plansze już rozegrane, ustawienia (dźwięk, automatyczne krzyżyki, czas, wygląd, język), to, czy pokazano już samouczek, datę pierwszej gry i liczbę plansz rozwiązanych tego dnia (tylko po to, żeby pierwszego dnia nie pokazywać reklam za wcześnie). Zapisuje też, czy odblokowano Star Battle Plus. Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu: planszę w toku (żeby można było do niej wrócić), statystyki każdego poziomu (rozwiązane plansze, najlepszy i średni czas, plansze bez podpowiedzi), dni, w których rozwiązano łamigłówkę dnia, i serie, plansze już rozegrane, ustawienia (dźwięk, automatyczne krzyżyki, czas, wygląd, język), ostatnio wybrany poziom, to, czy pokazano już samouczek i wskazówkę poziomu Mistrz, datę pierwszej gry, liczbę plansz rozwiązanych dzisiaj i czas ostatniej reklamy (tylko po to, żeby zachować odstępy między reklamami i pierwszego dnia nie pokazywać ich za wcześnie). Zapisuje też, czy odblokowano Star Battle Plus. Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa urządzenia
 
@@ -109,7 +109,7 @@ Google używa tych danych, żeby dostarczać i mierzyć reklamy, ograniczać ich
 
 ## Udostępnianie wyniku
 
-Gdy po łamigłówce dnia stukniesz „Udostępnij wynik”, gra przekazuje krótki tekst (numer łamigłówki, czas i serię) do systemowego okna udostępniania. Nic nie zostaje wysłane, dopóki sam nie wybierzesz aplikacji i nie wyślesz wiadomości; twórca niczego nie dostaje.
+Gdy po łamigłówce dnia stukniesz „Udostępnij wynik”, gra przekazuje krótki tekst (numer łamigłówki, czas, liczbę podpowiedzi i serię, nigdy rozwiązanie) do systemowego okna udostępniania, a tam, gdzie go nie ma, kopiuje tekst do schowka. Nic nie zostaje wysłane, dopóki sam nie wybierzesz aplikacji albo nie wkleisz tekstu i go nie wyślesz; twórca niczego nie dostaje.
 
 ## Zakupy (Star Battle Plus)
 
