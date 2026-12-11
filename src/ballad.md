@@ -31,7 +31,7 @@ The game does not ask for your age. It tells Google to treat every player as a u
 The game uses the Google Mobile Ads SDK (Google AdMob) and Google's User Messaging Platform for consent. Ads are limited to content rated for general audiences with parental guidance (PG), and sensitive categories such as gambling and dating are blocked. An ad is never needed to continue the story.
 
 When the game requests or shows an ad, the Google Mobile Ads SDK collects and sends to Google:
-- the device's advertising identifier (the Android advertising ID, or on iPhone and iPad the IDFA only if you allow tracking), an app-set identifier and the IP address, from which Google may infer an approximate location;
+- the device's advertising identifier (the Android advertising ID; on iPhone and iPad the game does not ask to track you, so the IDFA is not shared), an app-set identifier and the IP address, from which Google may infer an approximate location;
 - information about the device and the app (model, system version, language, app version), and how you interact with the ad (views, taps);
 - diagnostic data about the SDK.
 
@@ -42,7 +42,7 @@ Google uses this data to deliver and measure ads, to limit how often ads repeat,
 **Your choices.**
 - In the European Economic Area, the United Kingdom and Switzerland, every player gets only non-personalized, limited ads, so the game shows no consent form there (see Age and ads). In US states with privacy laws, the game may show Google's privacy message before loading ads; you can agree, refuse or choose options. If you refuse, Google shows only non-personalized or limited ads.
 - You can change your choice at any time with "Privacy choices" in the game's Settings, under "Support and privacy".
-- On iPhone and iPad the system asks whether the app may track you. If you choose "Ask App Not to Track", the IDFA is not shared. You can change this in Settings, Privacy & Security, Tracking.
+- On iPhone and iPad the game does not ask to track you and does not track you, so the IDFA is not shared.
 - On Android you can reset or delete your advertising ID in the system settings (Google, Ads, or Privacy, Ads).
 
 ## Purchases (Royal Ballad)
@@ -65,12 +65,12 @@ The game is made for players aged 13 and older. It is not directed at children u
 
 ## Permissions
 
-The game does not use the camera, microphone, location, contacts or user files. On Android it has the permissions needed for ads and purchases: internet, network state, the advertising ID permission, the system ad services permissions, and in-app billing, plus technical permissions added by these libraries (keeping the device awake while an ad or purchase finishes). On iPhone and iPad it may ask for permission to track (see Ads).
+The game does not use the camera, microphone, location, contacts or user files. On Android it has the permissions needed for ads and purchases: internet, network state, the advertising ID permission, the system ad services permissions, and in-app billing, plus technical permissions added by these libraries (keeping the device awake while an ad or purchase finishes). On iPhone and iPad it does not ask for permission to track.
 
 ## Deleting your data and your rights
 
 1. **Data on the device** (story progress, settings): uninstall the game, or clear its data in the Android settings. "Delete save" in the game removes the story progress. The developer keeps nothing anywhere else.
-2. **Ad data at Google:** reset or delete your advertising ID (Android) or turn off tracking (iPhone and iPad), and change your consent with "Privacy choices" in the game's Settings. Google keeps and deletes its data under its own policy; you can manage it at [myadcenter.google.com](https://myadcenter.google.com) and exercise your rights with Google directly.
+2. **Ad data at Google:** reset or delete your advertising ID (Android) and change your consent with "Privacy choices" in the game's Settings. Google keeps and deletes its data under its own policy; you can manage it at [myadcenter.google.com](https://myadcenter.google.com) and exercise your rights with Google directly.
 3. **Questions:** email pondoodlegames@yahoo.com.
 
 Purchase records are kept by Google Play and Apple under their terms; the developer cannot delete them. You may lodge a complaint with your data protection authority; in Poland this is the President of the Personal Data Protection Office (UODO).
@@ -105,7 +105,7 @@ Gra nie pyta o wiek. Prosi Google, by traktował każdego gracza jak użytkownik
 Gra używa Google Mobile Ads SDK (Google AdMob) i platformy zgód Google (User Messaging Platform). Reklamy są ograniczone do treści z oznaczeniem PG (dla wszystkich, pod okiem rodziców), a kategorie wrażliwe, takie jak hazard i randki, są zablokowane. Reklama nigdy nie jest potrzebna, żeby iść dalej w fabule.
 
 Gdy gra prosi o reklamę albo ją pokazuje, Google Mobile Ads SDK zbiera i wysyła do Google:
-- identyfikator reklamowy urządzenia (identyfikator reklamowy Androida, a na iPhonie i iPadzie IDFA tylko wtedy, gdy pozwolisz na śledzenie), identyfikator zestawu aplikacji i adres IP, z którego Google może ustalić przybliżoną lokalizację;
+- identyfikator reklamowy urządzenia (identyfikator reklamowy Androida; na iPhonie i iPadzie gra nie prosi o zgodę na śledzenie, więc IDFA nie jest udostępniany), identyfikator zestawu aplikacji i adres IP, z którego Google może ustalić przybliżoną lokalizację;
 - informacje o urządzeniu i aplikacji (model, wersja systemu, język, wersja aplikacji) oraz o tym, jak korzystasz z reklamy (wyświetlenia, stuknięcia);
 - dane diagnostyczne o działaniu SDK.
 
@@ -116,7 +116,7 @@ Google używa tych danych, żeby dostarczać i mierzyć reklamy, ograniczać ich
 **Twoje wybory.**
 - W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii każdy gracz dostaje tylko reklamy niespersonalizowane i ograniczone, więc gra nie pokazuje tam formularza zgody (zob. Wiek a reklamy). W stanach USA z przepisami o prywatności gra może przed wczytaniem reklam pokazać komunikat Google o prywatności; możesz się zgodzić, odmówić albo wybrać opcje. Po odmowie Google pokazuje tylko reklamy niespersonalizowane albo ograniczone.
 - Wybór możesz zmienić w każdej chwili przyciskiem „Ustawienia prywatności” w Ustawieniach gry, w części „Wsparcie i prywatność”.
-- Na iPhonie i iPadzie system pyta, czy aplikacja może Cię śledzić. Jeśli wybierzesz „Poproś, by aplikacja nie śledziła”, IDFA nie jest udostępniany. Zmienisz to w Ustawieniach, Prywatność i ochrona, Śledzenie.
+- Na iPhonie i iPadzie gra nie prosi o zgodę na śledzenie i nie śledzi, więc IDFA nie jest udostępniany.
 - Na Androidzie możesz zresetować albo usunąć identyfikator reklamowy w ustawieniach systemu (Google, Reklamy albo Prywatność, Reklamy).
 
 ## Zakupy (Królewska Ballada)
@@ -139,12 +139,12 @@ Gra jest przeznaczona dla graczy w wieku od 13 lat. Nie jest skierowana do dziec
 
 ## Uprawnienia
 
-Gra nie korzysta z aparatu, mikrofonu, lokalizacji, kontaktów ani plików użytkownika. Na Androidzie ma uprawnienia potrzebne do reklam i zakupów: internet, stan sieci, uprawnienie do identyfikatora reklamowego, uprawnienia systemowych usług reklamowych i płatności w aplikacji, a także uprawnienia techniczne dodane przez te biblioteki (podtrzymanie pracy urządzenia, gdy kończy się reklama albo zakup). Na iPhonie i iPadzie może poprosić o zgodę na śledzenie (zob. Reklamy).
+Gra nie korzysta z aparatu, mikrofonu, lokalizacji, kontaktów ani plików użytkownika. Na Androidzie ma uprawnienia potrzebne do reklam i zakupów: internet, stan sieci, uprawnienie do identyfikatora reklamowego, uprawnienia systemowych usług reklamowych i płatności w aplikacji, a także uprawnienia techniczne dodane przez te biblioteki (podtrzymanie pracy urządzenia, gdy kończy się reklama albo zakup). Na iPhonie i iPadzie nie prosi o zgodę na śledzenie.
 
 ## Usuwanie danych i Twoje prawa
 
 1. **Dane na urządzeniu** (postęp fabuły, ustawienia): odinstaluj grę albo wyczyść jej dane w ustawieniach Androida. „Usuń zapis” w grze usuwa postęp fabuły. Twórca nie przechowuje niczego gdzie indziej.
-2. **Dane reklamowe w Google:** zresetuj albo usuń identyfikator reklamowy (Android) albo wyłącz śledzenie (iPhone i iPad) i zmień zgodę przyciskiem „Ustawienia prywatności” w Ustawieniach gry. Google przechowuje i usuwa swoje dane według własnej polityki; możesz nimi zarządzać na [myadcenter.google.com](https://myadcenter.google.com) i realizować swoje prawa bezpośrednio w Google.
+2. **Dane reklamowe w Google:** zresetuj albo usuń identyfikator reklamowy (Android) i zmień zgodę przyciskiem „Ustawienia prywatności” w Ustawieniach gry. Google przechowuje i usuwa swoje dane według własnej polityki; możesz nimi zarządzać na [myadcenter.google.com](https://myadcenter.google.com) i realizować swoje prawa bezpośrednio w Google.
 3. **Pytania:** napisz na pondoodlegames@yahoo.com.
 
 Historię zakupów przechowują Google Play i Apple na swoich warunkach; twórca nie może jej usunąć. Możesz złożyć skargę do organu ochrony danych; w Polsce jest to Prezes Urzędu Ochrony Danych Osobowych (UODO).
