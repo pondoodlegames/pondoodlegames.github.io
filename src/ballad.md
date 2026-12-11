@@ -6,7 +6,7 @@ desc: Privacy policy of the game Tangerine Ballad: Capybara RPG (Ballada o Manda
 :en
 # Privacy policy: Tangerine Ballad: Capybara RPG
 
-Effective date: 4 December 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 11 December 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
 This policy covers the game Tangerine Ballad: Capybara RPG (Polish title: Ballada o Mandarynce) in Google Play and the App Store (`com.pondoodlegames.ballad`) and its builds for testers, under every localized name of the game in the stores.
 
@@ -16,7 +16,7 @@ The game has no accounts, no analytics of its own and no server of its own. You 
 
 ## What stays on the device
 
-The game stores on the device: your story progress and choices, the expedition in progress, your party, pantry, recipes and the Book, the lines you have already read, settings (language, sound, music, text speed and similar), and whether the Royal Ballad is unlocked and which of its options are on. For the ads it also stores the date of the first start, when the last ad was shown and how many bonus videos you watched today, and, after the one-time age question, only whether you are 18 or older (yes or no), never your year of birth. The game does not send this data anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: your story progress and choices, the expedition in progress, your party, pantry, recipes and the Book, the lines you have already read, settings (language, sound, music, text speed and similar), and whether the Royal Ballad is unlocked and which of its options are on. For the ads it also stores the date of the first start, when the last ad was shown and how many bonus videos you watched today. The game does not ask for your age; only a test version released before 4 December 2026 that asked once also keeps whether you were 18 or older (yes or no), never your year of birth (see Age and ads). The game does not send this data anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -80,7 +80,7 @@ If the game changes how it handles data, this policy will be updated before such
 :pl
 # Polityka prywatności: Ballada o Mandarynce (Tangerine Ballad: Capybara RPG)
 
-Obowiązuje od 4 grudnia 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Obowiązuje od 11 grudnia 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
 Polityka dotyczy gry Tangerine Ballad: Capybara RPG (polski tytuł: Ballada o Mandarynce) w Google Play i App Store (`com.pondoodlegames.ballad`) oraz jej wersji dla testerów, pod każdą przetłumaczoną nazwą gry w sklepach.
 
@@ -90,7 +90,7 @@ Gra nie ma kont, własnej analityki ani własnego serwera. Fabułę przechodzisz
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu: postęp fabuły i Twoje wybory, wyprawę w toku, drużynę, spiżarnię, przepisy i Księgę, przeczytane już kwestie, ustawienia (język, dźwięk, muzyka, tempo tekstu i podobne) oraz to, czy odblokowano Królewską Balladę i które jej opcje są włączone. Na potrzeby reklam zapisuje też datę pierwszego uruchomienia, czas ostatniej reklamy i liczbę obejrzanych dziś filmów za premię, a po jednorazowym pytaniu o wiek tylko to, czy masz co najmniej 18 lat (tak albo nie), nigdy rok urodzenia. Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu: postęp fabuły i Twoje wybory, wyprawę w toku, drużynę, spiżarnię, przepisy i Księgę, przeczytane już kwestie, ustawienia (język, dźwięk, muzyka, tempo tekstu i podobne) oraz to, czy odblokowano Królewską Balladę i które jej opcje są włączone. Na potrzeby reklam zapisuje też datę pierwszego uruchomienia, czas ostatniej reklamy i liczbę obejrzanych dziś filmów za premię. Gra nie pyta o wiek; tylko po wersji testowej sprzed 4 grudnia 2026, która raz o to pytała, zostaje zapisane, czy masz co najmniej 18 lat (tak albo nie), nigdy rok urodzenia (zob. Wiek a reklamy). Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa urządzenia
 
