@@ -6,17 +6,17 @@ desc: Privacy policy of the game Word Fit by Pondoodle Games
 :en
 # Privacy policy: Word Fit
 
-Effective date: 15 December 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
+Effective date: 16 December 2026. Developer: Pondoodle Games. Contact: pondoodlegames@yahoo.com.
 
-This policy covers the game Word Fit in Google Play and the App Store (`com.pondoodlegames.fillin`) and its builds for testers, under every localized name of the game in the stores (for example Wpasuj słowa, Kreuzgitter, Mots casés, スケルトン).
+This policy covers the game Word Fit in Google Play and the App Store (`com.pondoodlegames.fillin`) and its builds for testers, under every localized name of the game in the stores (Word Fit: Fill-In & Search, Krzyżosłówka, Kreuzgitter, Mots casés, Cruza palabras, スケルトン).
 
 ## In short
 
-The game has no accounts, no analytics of its own and no server of its own. You solve fill-in word puzzles on your device. The free game shows a full-screen ad from Google AdMob after a solved puzzle (never while you play) and, only when you ask for an extra hint, a short video ad. Google, not the developer, collects data for these ads, as described below. The one-time purchase Word Fit Plus removes the ads; after it, the game no longer loads ads. The developer receives no data about players from the game.
+The game has no accounts, no analytics of its own and no server of its own. You solve fill-in and word search puzzles on your device. The free game shows a full-screen ad from Google AdMob after a solved puzzle (never while you play) and, only when you ask for an extra hint, a short video ad. Google, not the developer, collects data for these ads, as described below. The one-time purchase Word Fit Plus removes the ads; after it, the game no longer loads ads. The developer receives no data about players from the game.
 
 ## What stays on the device
 
-The game stores on the device: the puzzles in progress with the words you placed, the hints you used and your undo history (so you can continue later), your statistics for each level and puzzle language (puzzles solved, best and average times, puzzles solved without hints), how many puzzles you solved on each day (for your weekly goal), your daily puzzle results and streaks, settings (sound, timer, dimming of words that don’t fit, look, zoom, app language, puzzle language), the level you played last, whether the practice puzzle and tips have been shown, the date you first played, how many puzzles you solved today and when the last ad was shown (used only to space out ads and to keep them away early on your first day). It also stores whether Word Fit Plus is unlocked. The game does not send this data anywhere. Uninstalling the game removes it from the device.
+The game stores on the device: the puzzles in progress with the words you placed or found, the hints you used and your undo history (so you can continue later), your statistics for each level and puzzle language (puzzles solved, best and average times, puzzles solved without hints), how many puzzles you solved on each day (for your weekly goal), your daily puzzle results and streaks, settings (sound, timer, dimming of words that don’t fit, look, zoom, app language, puzzle language), the level you played last, whether the practice puzzle and tips have been shown, the date you first played, how many puzzles you solved today and when the last ad was shown (used only to space out ads and to keep them away early on your first day). It also stores whether Word Fit Plus is unlocked. The game does not send this data anywhere. Uninstalling the game removes it from the device.
 
 ## Device backup
 
@@ -76,17 +76,17 @@ If the game changes how it handles data, this policy will be updated before such
 :pl
 # Polityka prywatności: Word Fit
 
-Obowiązuje od 15 grudnia 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
+Obowiązuje od 16 grudnia 2026. Twórca: Pondoodle Games. Kontakt: pondoodlegames@yahoo.com.
 
-Polityka dotyczy gry Word Fit (po polsku Wpasuj słowa) w Google Play i App Store (`com.pondoodlegames.fillin`) oraz jej wersji dla testerów, pod każdą przetłumaczoną nazwą gry w sklepach.
+Polityka dotyczy gry Word Fit (po polsku Krzyżosłówka) w Google Play i App Store (`com.pondoodlegames.fillin`) oraz jej wersji dla testerów, pod każdą przetłumaczoną nazwą gry w sklepach.
 
 ## W skrócie
 
-Gra nie ma kont, własnej analityki ani własnego serwera. Łamigłówki słowne rozwiązujesz na swoim urządzeniu. Darmowa gra pokazuje reklamę pełnoekranową Google AdMob po rozwiązanej łamigłówce (nigdy w trakcie gry), a krótki film reklamowy tylko na Twoją prośbę, w zamian za dodatkową podpowiedź. Dane do tych reklam zbiera Google, a nie twórca, tak jak opisano niżej. Jednorazowy zakup Wpasuj słowa Plus (Word Fit Plus) wyłącza reklamy; po nim gra nie wczytuje już reklam. Twórca nie dostaje z gry żadnych danych o graczach.
+Gra nie ma kont, własnej analityki ani własnego serwera. Łamigłówki słowne rozwiązujesz na swoim urządzeniu. Darmowa gra pokazuje reklamę pełnoekranową Google AdMob po rozwiązanej łamigłówce (nigdy w trakcie gry), a krótki film reklamowy tylko na Twoją prośbę, w zamian za dodatkową podpowiedź. Dane do tych reklam zbiera Google, a nie twórca, tak jak opisano niżej. Jednorazowy zakup Krzyżosłówka Plus (Word Fit Plus) wyłącza reklamy; po nim gra nie wczytuje już reklam. Twórca nie dostaje z gry żadnych danych o graczach.
 
 ## Co zostaje na urządzeniu
 
-Gra zapisuje na urządzeniu: łamigłówki w toku z wpisanymi słowami, użytymi podpowiedziami i historią cofania (żeby można było do nich wrócić), statystyki każdego poziomu i języka łamigłówek (rozwiązane łamigłówki, najlepszy i średni czas, łamigłówki bez podpowiedzi), liczbę łamigłówek rozwiązanych każdego dnia (do celu tygodnia), wyniki łamigłówek dnia i serie, ustawienia (dźwięk, czas, przygaszanie słów, które nie pasują, wygląd, przybliżenie, język gry, język łamigłówek), ostatnio wybrany poziom, to, czy pokazano już planszę próbną i wskazówki, datę pierwszej gry, liczbę łamigłówek rozwiązanych dzisiaj i czas ostatniej reklamy (tylko po to, żeby zachować odstępy między reklamami i pierwszego dnia nie pokazywać ich za wcześnie). Zapisuje też, czy odblokowano Plus. Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
+Gra zapisuje na urządzeniu: łamigłówki w toku z wpisanymi albo znalezionymi słowami, użytymi podpowiedziami i historią cofania (żeby można było do nich wrócić), statystyki każdego poziomu i języka łamigłówek (rozwiązane łamigłówki, najlepszy i średni czas, łamigłówki bez podpowiedzi), liczbę łamigłówek rozwiązanych każdego dnia (do celu tygodnia), wyniki łamigłówek dnia i serie, ustawienia (dźwięk, czas, przygaszanie słów, które nie pasują, wygląd, przybliżenie, język gry, język łamigłówek), ostatnio wybrany poziom, to, czy pokazano już planszę próbną i wskazówki, datę pierwszej gry, liczbę łamigłówek rozwiązanych dzisiaj i czas ostatniej reklamy (tylko po to, żeby zachować odstępy między reklamami i pierwszego dnia nie pokazywać ich za wcześnie). Zapisuje też, czy odblokowano Plus. Gra nigdzie tych danych nie wysyła. Odinstalowanie gry usuwa je z urządzenia.
 
 ## Kopia zapasowa urządzenia
 
@@ -115,7 +115,7 @@ Google używa tych danych, żeby dostarczać i mierzyć reklamy, ograniczać ich
 
 Gdy po łamigłówce stukniesz „Udostępnij wynik”, gra przekazuje krótki tekst (nazwę gry, poziom i numer albo datę łamigłówki, czas, liczbę podpowiedzi, a przy łamigłówce dnia także serię; nigdy żadnego słowa z rozwiązania; może dołączyć link do gry w sklepie) do systemowego okna udostępniania, a tam, gdzie go nie ma, kopiuje tekst do schowka. Nic nie zostaje wysłane, dopóki nie wybierzesz aplikacji albo nie wkleisz tekstu i go nie wyślesz; twórca niczego nie dostaje.
 
-## Zakupy (Wpasuj słowa Plus)
+## Zakupy (Krzyżosłówka Plus)
 
 Jednorazowy zakup Plus obsługuje Google Play na warunkach Google. Twórca nie dostaje danych karty ani adresu e-mail kupującego. Google przekazuje twórcy raporty sprzedaży z numerem zamówienia, kwotą, krajem i regionem. Gra używa do tego biblioteki Google Play Billing, która przetwarza dane według [Polityki prywatności Google](https://policies.google.com/privacy?hl=pl) i wysyła do Google dane diagnostyczne o swoim działaniu. Twórca nie ma do nich dostępu.
 
