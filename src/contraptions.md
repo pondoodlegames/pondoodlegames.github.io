@@ -43,7 +43,7 @@ Google uses this data to deliver and measure ads, to limit how often ads repeat,
 
 ## Sharing pictures and clips
 
-When you choose to share a picture or a clip of your machine, the game creates the file on your device from the game's own picture and sound (it does not use the camera or the microphone) and passes it with the game name to the system share sheet. Nothing is sent unless you pick an app and send it yourself; the developer receives nothing.
+When you choose to share a picture or a clip of your machine, the game creates the file on your device from the game's own picture and sound (it does not use the camera or the microphone) and passes it with the game name to the system share sheet. Nothing is sent unless you pick an app and send it yourself; the developer receives nothing. On iPhone and iPad, if you choose to save the clip to Photos, the system asks for permission to add it there; the game cannot see your other photos.
 
 ## Purchases (Workshop Plus)
 
@@ -113,7 +113,7 @@ Google używa tych danych, żeby dostarczać i mierzyć reklamy, ograniczać ich
 
 ## Udostępnianie zdjęć i filmów
 
-Gdy zechcesz udostępnić zdjęcie albo film ze swojej maszyny, gra tworzy plik na Twoim urządzeniu z własnego obrazu i dźwięku (nie używa aparatu ani mikrofonu) i przekazuje go razem z nazwą gry do systemowego okna udostępniania. Nic nie zostaje wysłane, dopóki nie wybierzesz aplikacji i nie wyślesz w niej pliku; twórca niczego nie dostaje.
+Gdy zechcesz udostępnić zdjęcie albo film ze swojej maszyny, gra tworzy plik na Twoim urządzeniu z własnego obrazu i dźwięku (nie używa aparatu ani mikrofonu) i przekazuje go razem z nazwą gry do systemowego okna udostępniania. Nic nie zostaje wysłane, dopóki nie wybierzesz aplikacji i nie wyślesz w niej pliku; twórca niczego nie dostaje. Na iPhonie i iPadzie, gdy zapisujesz film w Zdjęciach, system pyta o zgodę na jego dodanie; gra nie widzi Twoich innych zdjęć.
 
 ## Zakupy (Warsztat Plus)
 
